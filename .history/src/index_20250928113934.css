@@ -1,0 +1,134 @@
+
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.rtl-direction {
+  direction: rtl;
+  font-family: 'Noto Sans Arabic', sans-serif;
+}
+
+/* Subtle grid background utility */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(2, 6, 23, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(2, 6, 23, 0.08) 1px, transparent 1px);
+  background-size: 120px 120px;
+}
+
+/* Soft radial gradient accents used in hero */
+.hero-gradient {
+  background:
+    radial-gradient(60rem 60rem at 90% 10%, rgba(168, 85, 247, 0.28), transparent 40%),
+    radial-gradient(40rem 40rem at 100% 0%, rgba(99, 102, 241, 0.22), transparent 45%);
+}
+
+/* Fade the grid near edges */
+.mask-fade {
+  -webkit-mask-image: radial-gradient(80% 80% at 80% 20%, rgba(0,0,0,0.9), rgba(0,0,0,0.35) 60%, transparent 100%);
+          mask-image: radial-gradient(80% 80% at 80% 20%, rgba(0,0,0,0.9), rgba(0,0,0,0.35) 60%, transparent 100%);
+}
+
+
+
+@layer utilities {
+  .left-calc-50-220 {
+    left: calc(50% + 220px);
+  }
+  
+  .left-calc-50-440 {
+    left: calc(50% + 440px);
+  }
+  
+  .left-calc-50-660 {
+    left: calc(50% + 660px);
+  }
+  
+  .text-shadow {
+    text-shadow: 0 3px 8px rgba(0, 0, 0, 0.5);
+  }
+  
+  @keyframes fadeIn {
+    0% {
+      filter: blur(5px);
+      transform: translateY(calc(-50% + 75px));
+    }
+    100% {
+      opacity: 1;
+      filter: blur(0);
+    }
+  }
+  
+  .animate-fadeIn {
+    animation: fadeIn 0.75s ease-in-out 0.3s forwards;
+  }
+}
+
+/* Responsive styles */
+@media (min-width: 651px) and (max-width: 899px) {
+  .slider li {
+    width: 160px;
+    height: 270px;
+  }
+  
+  .left-calc-50-220 {
+    left: calc(50% + 170px);
+  }
+  
+  .left-calc-50-440 {
+    left: calc(50% + 340px);
+  }
+  
+  .left-calc-50-660 {
+    left: calc(50% + 510px);
+  }
+}
+
+@media (max-width: 650px) {
+  .slider li {
+    width: 130px;
+    height: 220px;
+  }
+  
+  .left-calc-50-220 {
+    left: calc(50% + 140px);
+  }
+  
+  .left-calc-50-440 {
+    left: calc(50% + 280px);
+  }
+  
+  .left-calc-50-660 {
+    left: calc(50% + 420px);
+  }
+  
+  .content {
+    max-width: 80vw !important;
+    left: 1rem !important;
+  }
+}
+
+/* Smooth transitions for the carousel */
+.slide-enter {
+  opacity: 0;
+  transform: scale(1.1);
+}
+
+.slide-enter-active {
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 500ms, transform 500ms;
+}
+
+.slide-exit {
+  opacity: 1;
+}
+
+.slide-exit-active {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 500ms, transform 500ms;
+}

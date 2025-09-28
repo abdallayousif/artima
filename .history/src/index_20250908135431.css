@@ -1,0 +1,14 @@
+
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.rtl-direction {
+  direction: rtl;
+  font-family: 'Noto Sans Arabic', sans-serif;
+}
