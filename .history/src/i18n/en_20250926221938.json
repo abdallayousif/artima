@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "portfolio": "Portfolio",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Creative Digital Solutions",
+    "subtitle": "We transform ideas into engaging digital experiences",
+    "cta": "Get Started"
+  },
+  "services": {
+    "title": "Our Services",
+    "webDesign": {
+      "title": "Website Design",
+      "description": "Professional, responsive websites that convert visitors into customers."
+    },
+    "digitalMarketing": {
+      "title": "Digital Marketing",
+      "description": "Data-driven strategies to grow your online presence and reach your target audience."
+    },
+    "motionGraphics": {
+      "title": "Motion Graphics",
+      "description": "Captivating animations and videos that tell your brand's story."
+    }
+  },
+  "about": {
+    "title": "About Artima",
+    "description": "Artima is a creative agency specializing in digital solutions. With years of experience, we help businesses stand out in the digital landscape through innovative design and strategic marketing.",
+    "mission": "Our mission is to deliver exceptional digital experiences that drive growth and create lasting impact for our clients across the globe.",
+    "stats": {
+      "projects": "Projects Completed",
+      "clients": "Happy Clients",
+      "years": "Years Experience",
+      "satisfaction": "Client Satisfaction"
+    },
+    "experienceYears": "Years of Excellence",
+    "learnMore": "Learn More About Us",
+    "teamTitle": "Meet Our Creative Team",
+    "teamDescription": "Our diverse team of experts brings together creativity, technology, and business acumen to deliver outstanding results.",
+    "valuesTitle": "Our Core Values",
+    "valuesDescription": "These principles guide everything we do and ensure we deliver the best possible results for our clients.",
+    "innovation": "Innovation",
+    "innovationDesc": "We constantly explore new technologies and creative approaches to stay ahead of the curve.",
+    "excellence": "Excellence",
+    "excellenceDesc": "We strive for perfection in every project, paying attention to the smallest details.",
+    "collaboration": "Collaboration",
+    "collaborationDesc": "We work closely with our clients as partners to achieve their business goals.",
+    "team": {
+      "founder": "Founder",
+      "creativeDirector": "Creative Director",
+      "leadDeveloper": "Lead Developer",
+      "uxDesigner": "UX Designer",
+      "marketingManager": "Marketing Manager",
+      "productManager": "Product Manager"
+    }
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "name": "Your Name",
+    "email": "Your Email",
+    "message": "Your Message",
+    "send": "Send Message"
+  }
+}
